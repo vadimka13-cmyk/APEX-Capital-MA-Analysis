@@ -1,0 +1,144 @@
+check_id,company_id,source_ref,detail
+DQ01,,01_Deal_Universe.xlsx!Deal Universe!R6,company_id_raw = 'С001': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Deal Universe!R7,company_id_raw = 'С002': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Deal Universe!R8,company_id_raw = 'С003': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Deal Universe!R9,company_id_raw = 'С004': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Deal Universe!R10,company_id_raw = 'С005': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Deal Universe!R11,company_id_raw = 'С006': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Deal Universe!R12,company_id_raw = 'С007': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Deal Universe!R13,company_id_raw = 'С008': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Deal Universe!R14,company_id_raw = 'С009': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Deal Universe!R15,company_id_raw = 'С010': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Deal Universe!R16,company_id_raw = 'С011': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Deal Universe!R17,company_id_raw = 'С012': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Deal Universe!R18,company_id_raw = 'С013': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Deal Universe!R19,company_id_raw = 'С014': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Deal Universe!R20,company_id_raw = 'С015': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Deal Universe!R21,company_id_raw = 'С016': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Deal Universe!R22,company_id_raw = 'С017': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Deal Universe!R23,company_id_raw = 'С018': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Deal Universe!R24,company_id_raw = 'С019': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Deal Universe!R25,company_id_raw = 'С020': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Financial Data!R4,company_id_raw = 'С001': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Financial Data!R5,company_id_raw = 'С002': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Financial Data!R6,company_id_raw = 'С003': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Financial Data!R7,company_id_raw = 'С004': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Financial Data!R8,company_id_raw = 'С005': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Financial Data!R9,company_id_raw = 'С006': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Financial Data!R10,company_id_raw = 'С007': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Financial Data!R11,company_id_raw = 'С008': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Financial Data!R12,company_id_raw = 'С009': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Financial Data!R13,company_id_raw = 'С010': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Financial Data!R14,company_id_raw = 'С011': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Financial Data!R15,company_id_raw = 'С012': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Financial Data!R16,company_id_raw = 'С013': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Financial Data!R17,company_id_raw = 'С014': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Financial Data!R18,company_id_raw = 'С015': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Financial Data!R19,company_id_raw = 'С016': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Financial Data!R20,company_id_raw = 'С017': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Financial Data!R21,company_id_raw = 'С018': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Financial Data!R22,company_id_raw = 'С019': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Financial Data!R23,company_id_raw = 'С020': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Data Quality!R4,company_id_raw = 'С001': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Data Quality!R5,company_id_raw = 'С002': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Data Quality!R6,company_id_raw = 'С003': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Data Quality!R7,company_id_raw = 'С004': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Data Quality!R8,company_id_raw = 'С005': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Data Quality!R9,company_id_raw = 'С006': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Data Quality!R10,company_id_raw = 'С007': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Data Quality!R11,company_id_raw = 'С008': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Data Quality!R12,company_id_raw = 'С009': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Data Quality!R13,company_id_raw = 'С010': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Data Quality!R14,company_id_raw = 'С011': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Data Quality!R15,company_id_raw = 'С012': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Data Quality!R16,company_id_raw = 'С013': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Data Quality!R17,company_id_raw = 'С014': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Data Quality!R18,company_id_raw = 'С015': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Data Quality!R19,company_id_raw = 'С016': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Data Quality!R20,company_id_raw = 'С017': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Data Quality!R21,company_id_raw = 'С018': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Data Quality!R22,company_id_raw = 'С019': первый символ U+0421
+DQ01,,01_Deal_Universe.xlsx!Data Quality!R23,company_id_raw = 'С020': первый символ U+0421
+DQ02,C002,01_Deal_Universe.xlsx!Data Quality!R5,"на листе: 'T-Bank', в справочнике: 'T-Technologies'"
+DQ02,C009,01_Deal_Universe.xlsx!Financial Data!R12,"на листе: 'CoinBase', в справочнике: 'Coinbase'"
+DQ02,C009,01_Deal_Universe.xlsx!Financial Scoring!R12,"на листе: 'CoinBase', в справочнике: 'Coinbase'"
+DQ02,C018,01_Deal_Universe.xlsx!Deal Universe!R23,"на листе: 'MercadoLibre (Mercado Pago)', в справочнике: 'MercadoLibre'"
+DQ02,C018,01_Deal_Universe.xlsx!Financial Data!R21,"на листе: 'MercadoLibre (Mercado Pago)', в справочнике: 'MercadoLibre'"
+DQ02,C018,01_Deal_Universe.xlsx!Data Quality!R21,"на листе: 'Mercado Pago', в справочнике: 'MercadoLibre'"
+DQ02,C018,01_Deal_Universe.xlsx!Financial Scoring!R21,"на листе: 'MercadoLibre (Mercado Pago)', в справочнике: 'MercadoLibre'"
+DQ03,,01_Deal_Universe.xlsx!Financial Data!R4,Sberbank: enterprise_value = #VALUE!
+DQ03,,01_Deal_Universe.xlsx!Financial Data!R6,VTB: enterprise_value = #VALUE!
+DQ03,,01_Deal_Universe.xlsx!Financial Data!R7,Alfa-Bank: enterprise_value = #VALUE!
+DQ03,,01_Deal_Universe.xlsx!Financial Data!R15,NatWest: enterprise_value = #VALUE!
+DQ03,,01_Deal_Universe.xlsx!Financial Data!R18,ING: enterprise_value = #VALUE!
+DQ03,,01_Deal_Universe.xlsx!Financial Data!R20,Deutsche Bank: enterprise_value = #VALUE!
+DQ04,C010,01_Deal_Universe.xlsx!Financial Data!R13,EBITDA 420000 млн против выручки 1200 млн (маржа 35000%)
+DQ05,C001,01_Deal_Universe.xlsx!Financial Data!R4,"тип: bank; valuation_type = P/B, P/E; EBITDA = 4089"
+DQ05,C002,01_Deal_Universe.xlsx!Financial Data!R5,"тип: bank; valuation_type = P/B, P/E; EBITDA = 1030"
+DQ05,C003,01_Deal_Universe.xlsx!Financial Data!R6,"тип: bank; valuation_type = P/B, P/E; EBITDA = 575"
+DQ05,C004,01_Deal_Universe.xlsx!Financial Data!R7,"тип: bank; valuation_type = P/B, P/E; EBITDA = 646"
+DQ05,C007,01_Deal_Universe.xlsx!Financial Data!R10,тип: bank; valuation_type = EV-based; EBITDA = 1.054
+DQ05,C008,01_Deal_Universe.xlsx!Financial Data!R11,тип: broker; valuation_type = P/E / EV-based; EBITDA = 2.52
+DQ05,C011,01_Deal_Universe.xlsx!Financial Data!R14,"тип: bank; valuation_type = P/E, P/B; EBITDA = 1.924"
+DQ05,C012,01_Deal_Universe.xlsx!Financial Data!R15,"тип: bank; valuation_type = P/B, P/E; EBITDA = 8.86"
+DQ05,C014,01_Deal_Universe.xlsx!Financial Data!R17,тип: bank; valuation_type = P/E / EV-based; EBITDA = 65
+DQ05,C015,01_Deal_Universe.xlsx!Financial Data!R18,"тип: bank; valuation_type = P/B, P/E; EBITDA = 9.15"
+DQ05,C017,01_Deal_Universe.xlsx!Financial Data!R20,"тип: bank; valuation_type = P/B, P/E; EBITDA = 9.73"
+DQ05,C019,01_Deal_Universe.xlsx!Financial Data!R22,"тип: bank; valuation_type = P/B, P/E; EBITDA = 4.1"
+DQ06,C014,01_Deal_Universe.xlsx!Data Quality!R17,Deal Universe: Public; Data Quality: «Private company with less standardized data»
+DQ07,C019,01_Deal_Universe.xlsx!Financial Data!R22,"Financial Data: Low; Data Quality: полнота 1, надёжность High"
+DQ08,,01_Deal_Universe.xlsx!Deal Universe!R6,"Sberbank: debt = ≈35, cash = ≈65"
+DQ08,,01_Deal_Universe.xlsx!Deal Universe!R7,"T-Technologies: debt = ≈5, cash = ≈8"
+DQ08,,01_Deal_Universe.xlsx!Deal Universe!R8,"VTB: debt = ≈30, cash = ≈45"
+DQ08,,01_Deal_Universe.xlsx!Deal Universe!R9,"Alfa-Bank: debt = ≈15, cash = ≈25"
+DQ08,,01_Deal_Universe.xlsx!Deal Universe!R10,"Ozon: debt = ≈4.5, cash = ≈2.5"
+DQ08,,01_Deal_Universe.xlsx!Deal Universe!R11,"PayPal: debt = ≈10, cash = ≈10.4"
+DQ08,,01_Deal_Universe.xlsx!Deal Universe!R12,"SoFi: debt = ≈4, cash = ≈3"
+DQ08,,01_Deal_Universe.xlsx!Deal Universe!R13,"Robinhood: debt = ≈0, cash = ≈4.3"
+DQ08,,01_Deal_Universe.xlsx!Deal Universe!R14,"Coinbase: debt = ≈7, cash = ≈11"
+DQ08,,01_Deal_Universe.xlsx!Deal Universe!R15,"Wise: debt = ≈0.5, cash = ≈13"
+DQ08,,01_Deal_Universe.xlsx!Deal Universe!R16,"Revolut: debt = n/a, cash = ≈50"
+DQ08,,01_Deal_Universe.xlsx!Deal Universe!R17,"NatWest: debt = ≈60, cash = ≈75"
+DQ08,,01_Deal_Universe.xlsx!Deal Universe!R18,"Nexi: debt = ≈6.8, cash = ≈1.8"
+DQ08,,01_Deal_Universe.xlsx!Deal Universe!R19,"Klarna: debt = ≈5, cash = ≈2"
+DQ08,,01_Deal_Universe.xlsx!Deal Universe!R20,"ING: debt = ≈300, cash = ≈550"
+DQ08,,01_Deal_Universe.xlsx!Deal Universe!R21,"Adyen: debt = ≈0.1, cash = ≈10"
+DQ08,,01_Deal_Universe.xlsx!Deal Universe!R22,"Deutsche Bank: debt = ≈1,200, cash = ≈500"
+DQ08,,01_Deal_Universe.xlsx!Deal Universe!R24,"Nubank: debt = ≈10, cash = ≈30"
+DQ08,,01_Deal_Universe.xlsx!Deal Universe!R25,"Grab: debt = ≈2, cash = ≈7"
+DQ09,C002,01_Deal_Universe.xlsx!Financial Scoring!R5,valuation_metric = 0.52; EV/Revenue = 0.52; балл 5 по шкале EV/EBITDA
+DQ09,C005,01_Deal_Universe.xlsx!Financial Scoring!R8,valuation_metric = 0.98; EV/Revenue = 0.98; балл 5 по шкале EV/EBITDA
+DQ09,C006,01_Deal_Universe.xlsx!Financial Scoring!R9,valuation_metric = 1.60; EV/Revenue = 1.60; балл 5 по шкале EV/EBITDA
+DQ09,C007,01_Deal_Universe.xlsx!Financial Scoring!R10,valuation_metric = 6.65; EV/Revenue = 6.65; балл 4 по шкале EV/EBITDA
+DQ09,C008,01_Deal_Universe.xlsx!Financial Scoring!R11,valuation_metric = 21.44; EV/Revenue = 21.44; балл 1 по шкале EV/EBITDA
+DQ09,C009,01_Deal_Universe.xlsx!Financial Scoring!R12,valuation_metric = 9.47; EV/Revenue = 9.47; балл 4 по шкале EV/EBITDA
+DQ09,C010,01_Deal_Universe.xlsx!Financial Scoring!R13,valuation_metric = 0.98; EV/Revenue = 0.98; балл 5 по шкале EV/EBITDA
+DQ09,C011,01_Deal_Universe.xlsx!Financial Scoring!R14,valuation_metric = 12.89; EV/Revenue = 12.89; балл 3 по шкале EV/EBITDA
+DQ09,C013,01_Deal_Universe.xlsx!Financial Scoring!R16,valuation_metric = 2.60; EV/Revenue = 2.60; балл 5 по шкале EV/EBITDA
+DQ09,C014,01_Deal_Universe.xlsx!Financial Scoring!R17,valuation_metric = 3.12; EV/Revenue = 3.12; балл 5 по шкале EV/EBITDA
+DQ09,C016,01_Deal_Universe.xlsx!Financial Scoring!R19,valuation_metric = 8.14; EV/Revenue = 8.14; балл 4 по шкале EV/EBITDA
+DQ09,C018,01_Deal_Universe.xlsx!Financial Scoring!R21,valuation_metric = 3.17; EV/Revenue = 3.17; балл 5 по шкале EV/EBITDA
+DQ09,C019,01_Deal_Universe.xlsx!Financial Scoring!R22,valuation_metric = 4.17; EV/Revenue = 4.17; балл 5 по шкале EV/EBITDA
+DQ09,C020,01_Deal_Universe.xlsx!Financial Scoring!R23,valuation_metric = 4.02; EV/Revenue = 4.02; балл 5 по шкале EV/EBITDA
+DQ11,C018,02_Financial_Model_Valuation.xlsx!Historical Financials!R39,"лист подписан «In EUR bn», компания отчитывается в USD"
+DQ11,C019,02_Financial_Model_Valuation.xlsx!Historical Financials!R10,"лист подписан «In EUR bn», компания отчитывается в USD"
+DQ12,C018,02_Financial_Model_Valuation.xlsx!Historical Financials!R39,модель: 25.569; Financial Data: 28.9 (-12%)
+DQ12,C019,02_Financial_Model_Valuation.xlsx!Historical Financials!R5,модель: 13.96; Financial Data: 16.3 (-14%)
+DQ13,C016,02_Financial_Model_Valuation.xlsx!Historical Financials!R27,Adyen 2024A: Operating Expenses = 0.87
+DQ14,C002,01_Deal_Universe.xlsx!Financial Data!R5,"revenue FY2024: файл 12298 млн USD, отчётность 6941 млн USD (+77%)"
+DQ14,C002,01_Deal_Universe.xlsx!Financial Data!R5,"revenue FY2025: файл 18331 млн USD, отчётность 9896 млн USD (+85%)"
+DQ14,C010,01_Deal_Universe.xlsx!Financial Data!R13,"revenue FY2024: файл 1418 млн USD, отчётность 2099 млн USD (-32%)"
+DQ14,C010,01_Deal_Universe.xlsx!Financial Data!R13,"revenue FY2025: файл 1621 млн USD, отчётность 2503 млн USD (-35%)"
+DQ14,C019,01_Deal_Universe.xlsx!Financial Data!R22,"revenue FY2024: файл 11240 млн USD, отчётность 5513 млн USD (+104%)"
+DQ14,C019,01_Deal_Universe.xlsx!Financial Data!R22,"revenue FY2025: файл 16300 млн USD, отчётность 6991 млн USD (+133%)"
+DQ15,C014,01_Deal_Universe.xlsx!Financial Data!R17,валюта отсутствует в справочнике курсов — строка в карантине (currency = SEK bn)
+DQ16,C004,,использовано подпоказателей: 1 из 3
+DQ16,C011,,использовано подпоказателей: 2 из 3
+DQ17,C005,01_Deal_Universe.xlsx!Deal Universe!R10,биржа: Moscow Exchange* → Moscow Exchange;
+DQ17,C010,01_Deal_Universe.xlsx!Deal Universe!R15,биржа: London Stock Exchange → Nasdaq; тикер: WISE → WSE
+DQ17,C020,01_Deal_Universe.xlsx!Deal Universe!R25,регион: Southern Asia → Southeast Asia;
+DQ18,C001,,market_cap на 2026-09-21 (investfunds.ru)
+DQ18,C002,,market_cap на 2025-12-31 (investfuture.ru)
+DQ18,C003,,market_cap на 2025-12-31 (investfuture.ru)
+DQ18,C005,,market_cap на 2025-12-31 (investfuture.ru)
+DQ18,C011,,market_cap на 2025-12-31 (AJ Bell / PA)

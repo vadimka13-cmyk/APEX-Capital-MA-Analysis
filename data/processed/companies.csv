@@ -1,0 +1,21 @@
+company_id,company_name,raw_aliases,country,region,subsector,business_type,valuation_basis,listing_status,ticker,exchange,reporting_currency,fiscal_year_end,master_note
+C001,Sberbank,Sberbank|Сбербанк,Russia,Eastern Europe,Banking,bank,equity,public,SBER,Moscow Exchange,RUB,12-31,
+C002,T-Technologies,T-Technologies|T-Bank,Russia,Eastern Europe,Digital Banking / FinTech,bank,equity,public,T,Moscow Exchange,RUB,12-31,В листе Deep Dive называется T-Bank
+C003,VTB,VTB,Russia,Eastern Europe,Banking,bank,equity,public,VTBR,Moscow Exchange,RUB,12-31,
+C004,Alfa-Bank,Alfa-Bank,Russia,Eastern Europe,Banking,bank,equity,private,,,RUB,12-31,Частный банк: рыночной оценки нет
+C005,Ozon,Ozon,Russia,Eastern Europe,E-commerce / FinTech,platform,enterprise,public,OZON,Moscow Exchange,RUB,12-31,В исходнике биржа помечена «Moscow Exchange*»
+C006,PayPal,PayPal,USA,North America,Payments,payments,enterprise,public,PYPL,Nasdaq,USD,12-31,
+C007,SoFi,SoFi,USA,North America,Digital Banking / FinTech,bank,equity,public,SOFI,Nasdaq,USD,12-31,Банковский холдинг: в исходнике оценивался через EV
+C008,Robinhood,Robinhood,USA,North America,Brokerage / FinTech,broker,equity,public,HOOD,Nasdaq,USD,12-31,
+C009,Coinbase,Coinbase|CoinBase,USA,North America,Crypto / Financial Infrastructure,platform,enterprise,public,COIN,Nasdaq,USD,12-31,
+C010,Wise,Wise,UK,Western Europe,Payments / FX,payments,enterprise,public,WSE,Nasdaq,USD,03-31,Основной листинг перенесён на Nasdaq 11.05.2026 (LSE — вторичный); отчётность в USD
+C011,Revolut,Revolut,UK,Western Europe,Digital Banking / FinTech,bank,equity,private,,,GBP,12-31,Частная компания: оценка по вторичной сделке
+C012,NatWest,NatWest,UK,Western Europe,Banking,bank,equity,public,NWG,London Stock Exchange,GBP,12-31,
+C013,Nexi,Nexi,Italy,Southern Europe,Payments,payments,enterprise,public,NEXI,Euronext Milan,EUR,12-31,
+C014,Klarna,Klarna,Sweden,Western Europe,BNPL / FinTech,bank,equity,public,KLAR,NYSE,USD,12-31,IPO на NYSE в сентябре 2025; лист Data Quality ошибочно называет частной
+C015,ING,ING,Netherlands,Western Europe,Banking,bank,equity,public,INGA,Euronext Amsterdam,EUR,12-31,
+C016,Adyen,Adyen,Netherlands,Western Europe,Payments,payments,enterprise,public,ADYEN,Euronext Amsterdam,EUR,12-31,
+C017,Deutsche Bank,Deutsche Bank,Germany,Western Europe,Banking,bank,equity,public,DBK,Xetra / Frankfurt,EUR,12-31,
+C018,MercadoLibre,MercadoLibre (Mercado Pago)|Mercado Pago|MercadoLibre,Argentina,Latin America,Digital Payments / FinTech,platform,enterprise,public,MELI,Nasdaq,USD,12-31,Цель — группа MercadoLibre: Mercado Pago отдельной отчётности не публикует
+C019,Nubank,Nubank,Brazil,Latin America,Digital Banking / FinTech,bank,equity,public,NU,NYSE,USD,12-31,
+C020,Grab,Grab,Singapore,Southeast Asia,Super App / FinTech,platform,enterprise,public,GRAB,Nasdaq,USD,12-31,В исходнике регион указан как Southern Asia

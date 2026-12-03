@@ -1,0 +1,22 @@
+step,source_ref,company_id,field,before,after,rule
+raw_facts,01_Deal_Universe.xlsx!Financial Data!R4,C001,company_id,С001,C001,normalize_company_id: кириллица → латиница
+raw_facts,01_Deal_Universe.xlsx!Financial Data!R5,C002,company_id,С002,C002,normalize_company_id: кириллица → латиница
+raw_facts,01_Deal_Universe.xlsx!Financial Data!R6,C003,company_id,С003,C003,normalize_company_id: кириллица → латиница
+raw_facts,01_Deal_Universe.xlsx!Financial Data!R7,C004,company_id,С004,C004,normalize_company_id: кириллица → латиница
+raw_facts,01_Deal_Universe.xlsx!Financial Data!R8,C005,company_id,С005,C005,normalize_company_id: кириллица → латиница
+raw_facts,01_Deal_Universe.xlsx!Financial Data!R9,C006,company_id,С006,C006,normalize_company_id: кириллица → латиница
+raw_facts,01_Deal_Universe.xlsx!Financial Data!R10,C007,company_id,С007,C007,normalize_company_id: кириллица → латиница
+raw_facts,01_Deal_Universe.xlsx!Financial Data!R11,C008,company_id,С008,C008,normalize_company_id: кириллица → латиница
+raw_facts,01_Deal_Universe.xlsx!Financial Data!R12,C009,company_id,С009,C009,normalize_company_id: кириллица → латиница
+raw_facts,01_Deal_Universe.xlsx!Financial Data!R13,C010,company_id,С010,C010,normalize_company_id: кириллица → латиница
+raw_facts,01_Deal_Universe.xlsx!Financial Data!R14,C011,company_id,С011,C011,normalize_company_id: кириллица → латиница
+raw_facts,01_Deal_Universe.xlsx!Financial Data!R15,C012,company_id,С012,C012,normalize_company_id: кириллица → латиница
+raw_facts,01_Deal_Universe.xlsx!Financial Data!R16,C013,company_id,С013,C013,normalize_company_id: кириллица → латиница
+raw_facts,01_Deal_Universe.xlsx!Financial Data!R17,C014,company_id,С014,C014,normalize_company_id: кириллица → латиница
+raw_facts,01_Deal_Universe.xlsx!Financial Data!R17,C014,currency,SEK bn,,валюта отсутствует в справочнике курсов — строка в карантине
+raw_facts,01_Deal_Universe.xlsx!Financial Data!R18,C015,company_id,С015,C015,normalize_company_id: кириллица → латиница
+raw_facts,01_Deal_Universe.xlsx!Financial Data!R19,C016,company_id,С016,C016,normalize_company_id: кириллица → латиница
+raw_facts,01_Deal_Universe.xlsx!Financial Data!R20,C017,company_id,С017,C017,normalize_company_id: кириллица → латиница
+raw_facts,01_Deal_Universe.xlsx!Financial Data!R21,C018,company_id,С018,C018,normalize_company_id: кириллица → латиница
+raw_facts,01_Deal_Universe.xlsx!Financial Data!R22,C019,company_id,С019,C019,normalize_company_id: кириллица → латиница
+raw_facts,01_Deal_Universe.xlsx!Financial Data!R23,C020,company_id,С020,C020,normalize_company_id: кириллица → латиница
