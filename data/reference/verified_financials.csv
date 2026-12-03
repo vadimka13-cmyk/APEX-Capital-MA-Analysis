@@ -1,0 +1,172 @@
+company_id,metric,period,value,currency,unit,source,source_url,as_of,note
+C001,revenue,FY2024,3819000,RUB,mn,investfuture.ru,https://investfuture.ru/financials/sber,2024-12-31,чистый операционный доход (МСФО)
+C001,revenue,FY2025,4240000,RUB,mn,investfuture.ru,https://investfuture.ru/financials/sber,2025-12-31,чистый операционный доход (МСФО)
+C001,net_income,FY2025,1707000,RUB,mn,investfuture.ru,https://investfuture.ru/financials/sber,2025-12-31,
+C001,equity,POINT,8352000,RUB,mn,investfuture.ru,https://investfuture.ru/financials/sber,2025-12-31,
+C001,market_cap,POINT,6211428,RUB,mn,investfunds.ru,https://investfunds.ru/stocks/Sberbank/,2026-09-21,MOEX; ао+ап
+C002,revenue,FY2024,543000,RUB,mn,investfuture.ru,https://investfuture.ru/financials/t/reports/msfo/2025,2024-12-31,"чистый операционный доход; «общая выручка» компании 1,4 трлн — другая метрика"
+C002,revenue,FY2025,774100,RUB,mn,investfuture.ru,https://investfuture.ru/financials/t/reports/msfo/2025,2025-12-31,чистый операционный доход
+C002,net_income,FY2025,177000,RUB,mn,investfuture.ru,https://investfuture.ru/financials/t/reports/msfo/2025,2025-12-31,
+C002,equity,POINT,683600,RUB,mn,investfuture.ru,https://investfuture.ru/financials/t/reports/msfo/2025,2025-12-31,
+C002,market_cap,POINT,879400,RUB,mn,investfuture.ru,https://investfuture.ru/financials/t/reports/msfo/2025,2025-12-31,
+C003,revenue,FY2024,1073000,RUB,mn,investfuture.ru,https://investfuture.ru/financials/vtbr/reports/msfo/2025,2024-12-31,чистый операционный доход
+C003,revenue,FY2025,1284000,RUB,mn,investfuture.ru,https://investfuture.ru/financials/vtbr/reports/msfo/2025,2025-12-31,чистый операционный доход
+C003,net_income,FY2025,502100,RUB,mn,company IR,https://finance.mail.ru/article/chistaya-pribyl-gruppy-vtb-po-msfo-za-2025-god-dostigla-5021-mlrd-rublej-69199523/,2025-12-31,пресс-релиз ВТБ (МСФО)
+C003,equity,POINT,2683000,RUB,mn,investfuture.ru,https://investfuture.ru/financials/vtbr/reports/msfo/2025,2025-12-31,
+C003,market_cap,POINT,1455000,RUB,mn,investfuture.ru,https://investfuture.ru/financials/vtbr/reports/msfo/2025,2025-12-31,
+C004,net_income,FY2024,209900,RUB,mn,Финмаркет/Интерфакс,https://www.finmarket.ru/currency/news.asp?id=6601579,2024-12-31,МСФО
+C004,net_income,FY2025,229900,RUB,mn,Финмаркет/Интерфакс,https://www.finmarket.ru/currency/news.asp?id=6601579,2025-12-31,"МСФО, опубликовано 17.04.2026"
+C004,equity,POINT,1070000,RUB,mn,Ведомости,https://www.vedomosti.ru/companies/alfa-bank,2025-06-30,"РСБУ, 1П2025 — приблизительно"
+C005,revenue,FY2024,615700,RUB,mn,investfuture.ru,https://investfuture.ru/financials/ozon/reports/msfo/2025,2024-12-31,
+C005,revenue,FY2025,998000,RUB,mn,investfuture.ru,https://investfuture.ru/financials/ozon/reports/msfo/2025,2025-12-31,
+C005,ebitda,FY2025,156400,RUB,mn,investfuture.ru,https://investfuture.ru/financials/ozon/reports/msfo/2025,2025-12-31,
+C005,operating_income,FY2025,71370,RUB,mn,investfuture.ru,https://investfuture.ru/financials/ozon/reports/msfo/2025,2025-12-31,
+C005,net_income,FY2025,-938,RUB,mn,investfuture.ru,https://investfuture.ru/financials/ozon/reports/msfo/2025,2025-12-31,
+C005,total_debt,POINT,1052000,RUB,mn,investfuture.ru,https://investfuture.ru/financials/ozon/reports/msfo/2025,2025-12-31,включая средства клиентов Ozon Банка
+C005,cash,POINT,845500,RUB,mn,investfuture.ru,https://investfuture.ru/financials/ozon/reports/msfo/2025,2025-12-31,
+C005,equity,POINT,-149300,RUB,mn,investfuture.ru,https://investfuture.ru/financials/ozon/reports/msfo/2025,2025-12-31,отрицательный капитал
+C005,market_cap,POINT,972800,RUB,mn,investfuture.ru,https://investfuture.ru/financials/ozon/reports/msfo/2025,2025-12-31,
+C006,revenue,FY2024,31797,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/pypl/financials/,2024-12-31,
+C006,revenue,FY2025,33172,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/pypl/financials/,2025-12-31,
+C006,operating_income,FY2025,6203,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/pypl/financials/,2025-12-31,
+C006,net_income,FY2025,5233,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/pypl/financials/,2025-12-31,
+C006,revenue,LTM,34300,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/pypl/statistics/,2026-11-13,последние 12 мес. на дату рыночных данных
+C006,ebitda,LTM,6520,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/pypl/statistics/,2026-11-13,последние 12 мес. на дату рыночных данных
+C006,net_income,LTM,4730,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/pypl/statistics/,2026-11-13,последние 12 мес. на дату рыночных данных
+C006,market_cap,POINT,49240,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/pypl/statistics/,2026-11-13,
+C006,enterprise_value,POINT,53210,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/pypl/statistics/,2026-11-13,
+C006,cash,POINT,10280,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/pypl/statistics/,2026-11-13,
+C006,total_debt,POINT,14250,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/pypl/statistics/,2026-11-13,
+C006,equity,POINT,19480,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/pypl/statistics/,2026-11-13,
+C007,revenue,FY2024,2643,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/sofi/financials/,2024-12-31,
+C007,revenue,FY2025,3583,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/sofi/financials/,2025-12-31,
+C007,operating_income,FY2025,525.86,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/sofi/financials/,2025-12-31,
+C007,net_income,FY2025,481.32,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/sofi/financials/,2025-12-31,
+C007,revenue,LTM,4690,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/sofi/statistics/,2026-11-27,последние 12 мес. на дату рыночных данных
+C007,net_income,LTM,737.86,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/sofi/statistics/,2026-11-27,последние 12 мес. на дату рыночных данных
+C007,market_cap,POINT,17350,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/sofi/statistics/,2026-11-27,
+C007,cash,POINT,2850,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/sofi/statistics/,2026-11-27,
+C007,total_debt,POINT,3980,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/sofi/statistics/,2026-11-27,
+C007,equity,POINT,11300,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/sofi/statistics/,2026-11-27,
+C008,revenue,FY2024,2951,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/hood/financials/,2024-12-31,
+C008,revenue,FY2025,4473,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/hood/financials/,2025-12-31,
+C008,operating_income,FY2025,2094,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/hood/financials/,2025-12-31,
+C008,net_income,FY2025,1883,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/hood/financials/,2025-12-31,
+C008,revenue,LTM,5080,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/hood/statistics/,2026-11-13,последние 12 мес. на дату рыночных данных
+C008,net_income,LTM,1980,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/hood/statistics/,2026-11-13,последние 12 мес. на дату рыночных данных
+C008,market_cap,POINT,70110,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/hood/statistics/,2026-11-13,
+C008,cash,POINT,24830,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/hood/statistics/,2026-11-13,
+C008,total_debt,POINT,22550,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/hood/statistics/,2026-11-13,
+C008,equity,POINT,10080,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/hood/statistics/,2026-11-13,
+C009,revenue,FY2024,6564,USD,mn,Royal Gazette,https://www.royalgazette.com/?p=512146,2024-12-31,total revenue по отчётности (агрегатор: 6 293)
+C009,revenue,FY2025,7181,USD,mn,Royal Gazette,https://www.royalgazette.com/?p=512146,2025-12-31,"total revenue по отчётности, +9% (агрегатор: 6 883)"
+C009,operating_income,FY2025,1483,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/coin/financials/,2025-12-31,
+C009,net_income,FY2025,1260,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/coin/financials/,2025-12-31,
+C009,revenue,LTM,5440,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/coin/statistics/,2026-11-27,последние 12 мес. на дату рыночных данных
+C009,ebitda,LTM,271.5,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/coin/statistics/,2026-11-27,последние 12 мес. на дату рыночных данных
+C009,net_income,LTM,-701.62,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/coin/statistics/,2026-11-27,последние 12 мес. на дату рыночных данных
+C009,market_cap,POINT,28340,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/coin/statistics/,2026-11-27,
+C009,enterprise_value,POINT,26410,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/coin/statistics/,2026-11-27,
+C009,cash,POINT,8820,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/coin/statistics/,2026-11-27,
+C009,total_debt,POINT,6890,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/coin/statistics/,2026-11-27,
+C009,equity,POINT,13940,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/coin/statistics/,2026-11-27,
+C010,revenue,FY2024,2099,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/wse/financials/,2024-12-31,фин. год заканчивается 31 марта: FY2025 = апр.2025–мар.2026
+C010,revenue,FY2025,2503,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/wse/financials/,2025-12-31,фин. год заканчивается 31 марта: FY2025 = апр.2025–мар.2026
+C010,operating_income,FY2025,1120,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/wse/financials/,2025-12-31,фин. год заканчивается 31 марта: FY2025 = апр.2025–мар.2026
+C010,net_income,FY2025,498.7,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/wse/financials/,2025-12-31,фин. год заканчивается 31 марта: FY2025 = апр.2025–мар.2026
+C010,revenue,LTM,2500,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/wse/statistics/,2026-10-23,последние 12 мес. на дату рыночных данных
+C010,ebitda,LTM,1130,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/wse/statistics/,2026-10-23,последние 12 мес. на дату рыночных данных
+C010,net_income,LTM,498.7,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/wse/statistics/,2026-10-23,последние 12 мес. на дату рыночных данных
+C010,market_cap,POINT,11340,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/wse/statistics/,2026-10-23,
+C010,enterprise_value,POINT,6430,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/wse/statistics/,2026-10-23,
+C010,cash,POINT,5390,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/wse/statistics/,2026-10-23,
+C010,total_debt,POINT,483.7,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/wse/statistics/,2026-10-23,
+C010,equity,POINT,1930,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/wse/statistics/,2026-10-23,
+C011,revenue,FY2024,3100,GBP,mn,company IR,https://www.revolut.com/en-AT/news/revolut_reports_record_profit_of_2_3bn_for_2025_as_revenue_surges_to_6bn/,2024-12-31,годовой отчёт Revolut
+C011,revenue,FY2025,4500,GBP,mn,company IR,https://www.revolut.com/en-AT/news/revolut_reports_record_profit_of_2_3bn_for_2025_as_revenue_surges_to_6bn/,2025-12-31,годовой отчёт Revolut
+C011,net_income,FY2025,1300,GBP,mn,company IR,https://www.revolut.com/lt-LT/news/revolut_reports_record_profit_of_2_3bn_for_2025_as_revenue_surges_to_6bn/,2025-12-31,
+C011,market_cap,POINT,75000,USD,mn,AJ Bell / PA,https://www.ajbell.co.uk/news/articles/revolut-reveals-record-profit-landmark-year-customer-base-jumps,2025-12-31,частная компания: оценка во вторичной сделке 2025 г.
+C012,revenue,FY2024,14703,GBP,mn,company IR,https://investors.natwestgroup.com/~/media/Files/R/RBS-IR-V2/results-center/13022026/nwg-fixed-income-slides.pdf,2024-12-31,total income по отчётности (агрегатор: 14 344)
+C012,revenue,FY2025,16641,GBP,mn,company IR,https://investors.natwestgroup.com/~/media/Files/R/RBS-IR-V2/results-center/13022026/nwg-fixed-income-slides.pdf,2025-12-31,total income по отчётности (агрегатор: 15 970)
+C012,net_income,FY2025,5479,GBP,mn,company IR,https://investors.natwestgroup.com/~/media/Files/R/RBS-IR-V2/results-center/13022026/nwg-fixed-income-slides.pdf,2025-12-31,прибыль акционерам
+C012,net_income,LTM,7960,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/nwg/statistics/,2026-11-13,последние 12 мес. на дату рыночных данных
+C012,market_cap,POINT,62740,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/nwg/statistics/,2026-11-13,
+C012,equity,POINT,57950,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/nwg/statistics/,2026-11-13,
+C013,revenue,FY2024,3512.6,EUR,mn,company IR,https://www.emarketstorage.it/sites/default/files/comunicati/2026-03/20260305_178185.pdf,2024-12-31,чистая выручка по отчётности компании (агрегатор даёт валовую 6 109)
+C013,revenue,FY2025,3585.2,EUR,mn,company IR,https://www.emarketstorage.it/sites/default/files/comunicati/2026-03/20260305_178185.pdf,2025-12-31,чистая выручка по отчётности компании (агрегатор даёт валовую 6 273)
+C013,ebitda,FY2025,1904.3,EUR,mn,company IR,https://www.emarketstorage.it/sites/default/files/comunicati/2026-03/20260305_178185.pdf,2025-12-31,
+C013,net_income,FY2025,-3377,EUR,mn,stockanalysis.com,https://stockanalysis.com/quote/bit/NEXI/financials/,2025-12-31,"убыток из-за списания гудвила 3,7 млрд; нормализованная прибыль 783,3"
+C013,net_debt,POINT,4940,EUR,mn,quifinanza.it,https://quifinanza.it/borse/borsa-italiana/azioni/GETTEX/N0XA/,2025-12-31,"чистый финансовый долг, PFN/EBITDA 2,6x"
+C013,market_cap,POINT,5160,EUR,mn,stockanalysis.com,https://stockanalysis.com/quote/bit/NEXI/statistics/,2026-10-23,
+C013,equity,POINT,6810,EUR,mn,stockanalysis.com,https://stockanalysis.com/quote/bit/NEXI/statistics/,2026-10-23,
+C014,revenue,FY2024,2811,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/klar/financials/,2024-12-31,
+C014,revenue,FY2025,3509,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/klar/financials/,2025-12-31,
+C014,operating_income,FY2025,-206,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/klar/financials/,2025-12-31,
+C014,net_income,FY2025,-294,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/klar/financials/,2025-12-31,
+C014,revenue,LTM,4040,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/klar/statistics/,2026-10-26,последние 12 мес. на дату рыночных данных
+C014,ebitda,LTM,-20,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/klar/statistics/,2026-10-26,последние 12 мес. на дату рыночных данных
+C014,net_income,LTM,-142,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/klar/statistics/,2026-10-26,последние 12 мес. на дату рыночных данных
+C014,market_cap,POINT,4750,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/klar/statistics/,2026-10-26,
+C014,enterprise_value,POINT,1690,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/klar/statistics/,2026-10-26,
+C014,cash,POINT,4810,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/klar/statistics/,2026-10-26,
+C014,total_debt,POINT,1750,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/klar/statistics/,2026-10-26,
+C014,equity,POINT,2670,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/klar/statistics/,2026-10-26,
+C015,revenue,FY2024,22615,EUR,mn,company IR,https://www.vfb.be/Media/Default/pdf/4qfy2025-ing-press-release.pdf,2024-12-31,total income по отчётности (агрегатор: 20 054)
+C015,revenue,FY2025,23035,EUR,mn,company IR,https://www.vfb.be/Media/Default/pdf/4qfy2025-ing-press-release.pdf,2025-12-31,total income по отчётности (агрегатор: 24 459)
+C015,net_income,FY2025,6327,EUR,mn,company IR,https://www.vfb.be/Media/Default/pdf/4qfy2025-ing-press-release.pdf,2025-12-31,"net result, ROE 13,2%"
+C015,net_income,LTM,8700,EUR,mn,stockanalysis.com,https://stockanalysis.com/quote/ams/INGA/statistics/,2026-10-23,последние 12 мес. на дату рыночных данных
+C015,market_cap,POINT,80830,EUR,mn,stockanalysis.com,https://stockanalysis.com/quote/ams/INGA/statistics/,2026-10-23,
+C015,equity,POINT,51390,EUR,mn,stockanalysis.com,https://stockanalysis.com/quote/ams/INGA/statistics/,2026-10-23,
+C016,revenue,FY2024,1996.0,EUR,mn,company IR,https://www.adyen.com/press-and-media/adyen-publishes-h2-2025-financial-results-3pgu2,2024-12-31,чистая выручка (net revenue)
+C016,revenue,FY2025,2364.2,EUR,mn,company IR,https://www.adyen.com/press-and-media/adyen-publishes-h2-2025-financial-results-3pgu2,2025-12-31,чистая выручка (net revenue)
+C016,ebitda,FY2025,1245.7,EUR,mn,company IR,https://www.adyen.com/press-and-media/adyen-publishes-h2-2025-financial-results-3pgu2,2025-12-31,
+C016,net_income,FY2025,1063,EUR,mn,stockanalysis.com,https://stockanalysis.com/quote/ams/ADYEN/financials/,2025-12-31,
+C016,revenue,LTM,2580,EUR,mn,stockanalysis.com,https://stockanalysis.com/quote/ams/ADYEN/statistics/,2026-10-30,последние 12 мес. на дату рыночных данных
+C016,ebitda,LTM,1290,EUR,mn,stockanalysis.com,https://stockanalysis.com/quote/ams/ADYEN/statistics/,2026-10-30,последние 12 мес. на дату рыночных данных
+C016,net_income,LTM,1130,EUR,mn,stockanalysis.com,https://stockanalysis.com/quote/ams/ADYEN/statistics/,2026-10-30,последние 12 мес. на дату рыночных данных
+C016,market_cap,POINT,26100,EUR,mn,stockanalysis.com,https://stockanalysis.com/quote/ams/ADYEN/statistics/,2026-10-30,
+C016,enterprise_value,POINT,14110,EUR,mn,stockanalysis.com,https://stockanalysis.com/quote/ams/ADYEN/statistics/,2026-10-30,
+C016,cash,POINT,12400,EUR,mn,stockanalysis.com,https://stockanalysis.com/quote/ams/ADYEN/statistics/,2026-10-30,денежные средства включают расчёты с мерчантами
+C016,total_debt,POINT,409.36,EUR,mn,stockanalysis.com,https://stockanalysis.com/quote/ams/ADYEN/statistics/,2026-10-30,
+C016,equity,POINT,5910,EUR,mn,stockanalysis.com,https://stockanalysis.com/quote/ams/ADYEN/statistics/,2026-10-30,
+C016,shares_out,POINT,31.57,EUR,mn,stockanalysis.com,https://stockanalysis.com/quote/ams/ADYEN/statistics/,2026-10-30,
+C017,revenue,FY2024,30100,EUR,mn,company IR,https://www.db.com/news/detail/20260129-full-year-results-2025,2024-12-31,"net revenues по отчётности (32,1 млрд = +7% г/г)"
+C017,revenue,FY2025,32100,EUR,mn,company IR,https://www.db.com/news/detail/20260129-full-year-results-2025,2025-12-31,net revenues по отчётности (агрегатор: 29 727)
+C017,net_income,FY2025,6120,EUR,mn,Il Sole 24 Ore,https://en.ilsole24ore.com/art/deutsche-bank-reports-net-profit-612-billion-better-than-estimated-AIF8og7,2025-12-31,"прибыль акционерам; чистая прибыль группы 7,1 млрд"
+C017,net_income,LTM,6090,EUR,mn,stockanalysis.com,https://stockanalysis.com/quote/etr/DBK/statistics/,2026-10-22,последние 12 мес. на дату рыночных данных
+C017,market_cap,POINT,51910,EUR,mn,stockanalysis.com,https://stockanalysis.com/quote/etr/DBK/statistics/,2026-10-22,
+C017,equity,POINT,80400,EUR,mn,stockanalysis.com,https://stockanalysis.com/quote/etr/DBK/statistics/,2026-10-22,
+C018,revenue,FY2024,20777,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/meli/financials/,2024-12-31,
+C018,revenue,FY2025,28893,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/meli/financials/,2025-12-31,
+C018,operating_income,FY2025,3201,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/meli/financials/,2025-12-31,
+C018,net_income,FY2025,1997,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/meli/financials/,2025-12-31,
+C018,revenue,LTM,38520,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/meli/statistics/,2026-11-20,последние 12 мес. на дату рыночных данных
+C018,ebitda,LTM,3940,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/meli/statistics/,2026-11-20,последние 12 мес. на дату рыночных данных
+C018,net_income,LTM,1890,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/meli/statistics/,2026-11-20,последние 12 мес. на дату рыночных данных
+C018,market_cap,POINT,68690,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/meli/statistics/,2026-11-20,
+C018,enterprise_value,POINT,77480,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/meli/statistics/,2026-11-20,
+C018,cash,POINT,7400,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/meli/statistics/,2026-11-20,
+C018,total_debt,POINT,16180,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/meli/statistics/,2026-11-20,
+C018,equity,POINT,8200,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/meli/statistics/,2026-11-20,
+C018,shares_out,POINT,50.7,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/meli/statistics/,2026-11-20,
+C019,revenue,FY2024,5513,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/nu/financials/,2024-12-31,"банковская выручка за вычетом процентных расходов; валовая выручка по отчётности 16,3 млрд"
+C019,revenue,FY2025,6991,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/nu/financials/,2025-12-31,"банковская выручка за вычетом процентных расходов; валовая выручка по отчётности 16,3 млрд"
+C019,net_income,FY2025,2869,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/nu/financials/,2025-12-31,"банковская выручка за вычетом процентных расходов; валовая выручка по отчётности 16,3 млрд"
+C019,net_income,LTM,3920,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/nu/statistics/,2026-11-20,последние 12 мес. на дату рыночных данных
+C019,market_cap,POINT,54530,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/nu/statistics/,2026-11-20,
+C019,equity,POINT,14340,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/nu/statistics/,2026-11-20,
+C019,shares_out,POINT,4840,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/nu/statistics/,2026-11-20,
+C019,equity,FY2025,11291,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/nu/financials/balance-sheet/,2025-12-31,капитал на 31.12.2025
+C019,revenue_gross,FY2025,16300,USD,mn,company IR,https://international.nubank.com.br/company/nu-holdings-ltd-reports-fourth-quarter-and-full-year-2025-financial-results/,2025-12-31,валовая выручка по отчётности компании
+C020,revenue,FY2024,2797,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/grab/financials/,2024-12-31,
+C020,revenue,FY2025,3370,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/grab/financials/,2025-12-31,
+C020,operating_income,FY2025,80,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/grab/financials/,2025-12-31,
+C020,net_income,FY2025,268,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/grab/financials/,2025-12-31,
+C020,revenue,LTM,3970,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/grab/statistics/,2026-11-27,последние 12 мес. на дату рыночных данных
+C020,ebitda,LTM,446,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/grab/statistics/,2026-11-27,последние 12 мес. на дату рыночных данных
+C020,net_income,LTM,587,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/grab/statistics/,2026-11-27,последние 12 мес. на дату рыночных данных
+C020,market_cap,POINT,11590,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/grab/statistics/,2026-11-27,
+C020,enterprise_value,POINT,7760,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/grab/statistics/,2026-11-27,
+C020,cash,POINT,5900,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/grab/statistics/,2026-11-27,
+C020,total_debt,POINT,2070,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/grab/statistics/,2026-11-27,
+C020,equity,POINT,7260,USD,mn,stockanalysis.com,https://stockanalysis.com/stocks/grab/statistics/,2026-11-27,
